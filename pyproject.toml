@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "grpcio-tools>=1.63.0"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "matrix-sdk-python"
+version = "0.1.0"
+description = "Python SDK for Matrix Controller - service registration, heartbeat, and deregistration"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = [
+    "grpcio>=1.63.0",
+    "grpcio-tools>=1.63.0",
+    "protobuf>=4.25.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/onexmatrix/matrix-sdk-python"
+
+[tool.setuptools.packages.find]
+where = ["src"]
